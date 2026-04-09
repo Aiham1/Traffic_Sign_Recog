@@ -9,7 +9,7 @@ st.write('Load a photo that contain a traffic sign')
 
 @st.cache_resource
 def load_my_model():
-    return load_model('Traffic_sign_model.h5')
+    return load_model('models/Traffic_sign_model.h5')
 
 model = load_my_model()
 
